@@ -1,5 +1,5 @@
 //import {XR8Promise} from '@8thwall/engine-binary'
-import {XR8Promise} from './@8thwall/engine/index.js'
+import {XR8Promise} from './@8thwall/engine/'
 
 //video
 import outsideTarget_video from './image-targets/weddingCard-target.json' with { type: 'json' }
