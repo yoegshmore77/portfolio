@@ -1,8 +1,8 @@
 //import {XR8Promise} from '@8thwall/engine-binary'
-import {XR8Promise} from '/portfolio/myprojects/wed/@8thwall/engine'
+import {XR8Promise} from './@8thwall/engine/index.js'
 
 //video
-import outsideTarget_video from '/portfolio/myprojects/wed/image-targets/weddingCard-target.json' with { type: 'json' }
+import outsideTarget_video from './image-targets/weddingCard-target.json' with { type: 'json' }
 
 XR8Promise.then((XR8) => {
   console.log('8th Wall XR8 loaded:', XR8)
